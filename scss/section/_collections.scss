@@ -1,0 +1,114 @@
+@use "../variables" as *;
+
+.main .container {
+	padding: 0px 15px;
+}
+
+.collections {
+	position: relative;
+	width: 100%;
+}
+
+.image-container {
+	max-width: 100%;
+	position: relative;
+
+	background-image: url("../assets/images/07.png");
+	background-size: cover;
+	background-position: center;
+	background-repeat: no-repeat;
+	min-height: 600px;
+	align-items: center;
+
+	@media screen and (max-width: 768px) {
+		min-height: 420px;
+	}
+
+	@media screen and (max-width: 576px) {
+		min-height: 552px;
+	}
+
+	.collections-description {
+		display: flex;
+		flex-direction: column;
+		gap: 20px;
+		padding-top: 70px;
+
+		@media screen and (max-width: 768px) {
+			padding-top: 50px;
+		}
+
+		.collections-subtitles {
+			display: flex;
+			gap: 20px;
+
+			&__svg {
+				width: 60px;
+				height: 60px;
+
+				@media screen and (max-width: 768px) {
+					width: 50px;
+					height: 50px;
+				}
+			}
+
+			.h-two {
+				margin: 0px;
+				color: $senary-color;
+				line-height: 100%;
+			}
+		}
+	}
+
+	.collections-text {
+		margin: 0px;
+		color: $senary-color;
+		font-size: 18px;
+		font-weight: 500;
+		line-height: 150%;
+		letter-spacing: 0%;
+		width: 580px;
+
+		@media screen and (max-width: 768px) {
+			font-size: 16px;
+			width: 510px;
+			height: 170px;
+		}
+
+		@media screen and (max-width: 576px) {
+			line-height: 140%;
+			width: 290px;
+			height: 280px;
+
+			br {
+				display: none;
+			}
+		}
+
+		p:first-child {
+			margin: 0px 0px 20px 0px;
+		}
+	}
+
+	.standart-btn {
+		width: fit-content;
+		height: unset;
+		background: $octonary-color;
+		color: $tredecenary-color;
+		border: none;
+		margin-top: 40px;
+		padding: 21px 10px;
+		min-width: 227px;
+
+		@media screen and (max-width: 768px) {
+			min-width: 190px;
+			padding: 14.5px 35px;
+			margin-top: 20px;
+		}
+
+		@media screen and (max-width: 576px) {
+			max-width: 100%;
+			width: 100%;
+		}
+	}
+}

@@ -1,0 +1,250 @@
+@use "../variables" as *;
+
+.footer-block {
+	display: flex;
+	justify-content: space-between;
+	padding-top: 1.4375rem;
+	padding-bottom: 1.4375rem;
+	white-space: nowrap;
+
+	@media screen and (max-width: 1200px) {
+		display: flex;
+		flex-direction: column;
+		gap: 30px;
+	}
+
+	@media screen and (max-width: 576px) {
+		font-size: 16px;
+		gap: 20px;
+	}
+
+	&__number {
+		display: flex;
+		flex-direction: column;
+		gap: 35px;
+		grid-column: 1;
+		grid-row: 1;
+
+		@media screen and (max-width: 1200px) {
+			flex-direction: row;
+			justify-content: space-between;
+			gap: 30px;
+		}
+
+		@media screen and (max-width: 768px) {
+			display: flex;
+			justify-content: space-between;
+		}
+
+		@media screen and (max-width: 576px) {
+			display: none;
+		}
+	}
+
+	.title-container {
+		display: flex;
+		flex-direction: column;
+		gap: 0.9375rem;
+
+		@media screen and (max-width: 1200px) {
+			grid-column: 2;
+			justify-self: center;
+		}
+	}
+
+	&__other {
+		display: flex;
+		gap: 60px;
+
+		@media screen and (max-width: 1200px) {
+			display: none;
+		}
+
+		@media screen and (max-width: 768px) {
+			justify-content: space-between;
+			padding-bottom: 16px;
+		}
+
+		@media screen and (max-width: 576px) {
+			padding-bottom: 0;
+		}
+	}
+
+	&__social-media {
+		display: flex;
+		flex-direction: column;
+
+		@media screen and (max-width: 1200px) {
+			display: none;
+		}
+	}
+
+	&__other-and__social-media {
+		display: none;
+
+		@media screen and (max-width: 1200px) {
+			display: flex;
+			justify-content: space-between;
+		}
+
+		@media screen and (max-width: 768px) {
+			flex-direction: column;
+			gap: 20px;
+		}
+
+		@media screen and (max-width: 576px) {
+			display: none;
+		}
+	}
+
+	&__other-1200 {
+		@media screen and (max-width: 1200px) {
+			display: flex;
+			gap: 60px;
+		}
+
+		@media screen and (max-width: 768px) {
+			gap: 0px;
+			justify-content: space-between;
+			padding-bottom: 12px;
+			border-bottom: 1px solid $nonary-color;
+		}
+	}
+
+	&__social-media-1200 {
+		padding-right: 50px;
+
+		@media screen and (max-width: 768px) {
+			padding: 0;
+		}
+
+		.title-link__social-media {
+			@media screen and (max-width: 768px) {
+				justify-content: center;
+			}
+		}
+	}
+
+	&__logo576 {
+		display: none;
+
+		@media screen and (max-width: 576px) {
+			display: block;
+		}
+	}
+
+	&__number-and__reproduction576 {
+		display: none;
+
+		@media screen and (max-width: 1200px) {
+			display: none;
+		}
+
+		@media screen and (max-width: 576px) {
+			display: flex;
+			justify-content: space-between;
+		}
+	}
+
+	&__new-items__and-about-us {
+		display: none;
+
+		@media screen and (max-width: 1200px) {
+			display: none;
+		}
+
+		@media screen and (max-width: 576px) {
+			display: flex;
+			justify-content: space-between;
+			padding-right: 10px;
+			padding-bottom: 20px;
+			border-bottom: 1px solid $nonary-color;
+		}
+	}
+
+	&__other-and__social-media576 {
+		display: none;
+
+		@media screen and (max-width: 576px) {
+			display: block;
+		}
+	}
+
+	&__reproduction {
+		display: flex;
+		flex-direction: column;
+		gap: 0.9375rem;
+		font-size: 18px;
+		font-weight: 500;
+		line-height: 150%;
+		color: $tertiary-color;
+
+		@media screen and (max-width: 576px) {
+			font-size: 16px;
+		}
+	}
+
+	&__new-items {
+		display: flex;
+		flex-direction: column;
+		gap: 0.9375rem;
+	}
+
+	&__about-us {
+		display: flex;
+		flex-direction: column;
+		gap: 0.9375rem;
+	}
+}
+
+.footer-title {
+	font-size: 20px;
+	font-weight: 500;
+	line-height: 100%;
+	color: $quaternary-color;
+	cursor: pointer;
+
+	@media screen and (max-width: 576px) {
+		font-size: 16px;
+	}
+}
+
+.title-link__ul {
+	display: flex;
+	flex-direction: column;
+	gap: 1.125rem;
+	font-size: 1.125rem;
+	font-weight: 500;
+	line-height: 100%;
+	color: $tertiary-color;
+	cursor: pointer;
+
+	@media screen and (max-width: 576px) {
+		font-size: 16px;
+	}
+}
+
+.footer-svg {
+	display: flex;
+	align-items: center;
+	gap: 30px;
+
+	@media screen and (max-width: 768px) {
+		justify-content: center;
+		align-items: center;
+	}
+}
+
+.title-link__social-media {
+	font-size: 12px;
+	display: flex;
+	flex-direction: column;
+	gap: 15px;
+	color: $tertiary-color;
+	padding-top: 0.625rem;
+
+	@media screen and (max-width: 768px) {
+		flex-direction: row;
+		gap: 0px;
+	}
+}

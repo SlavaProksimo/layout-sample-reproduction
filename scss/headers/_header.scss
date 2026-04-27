@@ -1,0 +1,82 @@
+@use "../variables" as *;
+@use "../mixins" as *;
+
+.header {
+	@media screen and (max-width: 768px) {
+		padding: 25px 0px;
+	}
+
+	@media screen and (max-width: 576px) {
+		width: 100%;
+		background-color: #fff;
+	}
+}
+
+.header .container {
+	@media screen and (max-width: 576px) {
+		padding: 0px;
+	}
+}
+
+.header-inner {
+	@include flex-between;
+
+	@media screen and (max-width: 768px) {
+		flex-direction: column;
+		gap: 16px;
+	}
+}
+
+.header-nav {
+	display: flex;
+	gap: 60px;
+
+	@media screen and (max-width: 768px) {
+		width: 100%;
+		padding-top: 16px;
+		border-top: 0.0625rem solid $nonary-color;
+		justify-content: space-between;
+		align-items: center;
+	}
+
+	@media screen and (max-width: 576px) {
+		border: none;
+		display: block;
+		background-color: $quinary-color;
+		padding-bottom: 16px;
+	}
+
+	&__ul {
+		font-size: 20px;
+		font-weight: 500;
+		list-style: none;
+		white-space: nowrap;
+		display: flex;
+		gap: 70px;
+
+		@media screen and (max-width: 1200px) {
+			font-size: 18px;
+		}
+
+		@media screen and (max-width: 576px) {
+			display: none;
+		}
+	}
+
+	&__item {
+		@media screen and (max-width: 576px) {
+			display: flex;
+			flex-direction: row-reverse;
+			justify-content: space-between;
+			padding: 0 10px;
+		}
+
+		.svg__se {
+			display: none;
+
+			@media screen and (max-width: 576px) {
+				display: block;
+			}
+		}
+	}
+}

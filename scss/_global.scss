@@ -1,0 +1,124 @@
+@use "variables" as *;
+
+.html {
+	font-family: Releway;
+	height: 100%;
+	scroll-behavior: smooth;
+	font-size: 16px;
+}
+
+.body {
+	height: 100%;
+	display: flex;
+	flex-direction: column;
+	background-color: $denary-color;
+	margin: 0 auto;
+}
+
+.container {
+	max-width: 1140px;
+	width: 100%;
+	margin: 0 auto;
+	padding: 0px 10px;
+	padding-bottom: 0px;
+
+	@media screen and (max-width: 1200px) {
+		padding: 0px 15px;
+	}
+
+	@media screen and (max-width: 768px) {
+		padding: 0px 15px;
+	}
+}
+
+.standart-btn {
+	line-height: 100%;
+	font-weight: 500;
+	font-size: 20px;
+	width: 227px;
+	height: 65px;
+	cursor: pointer;
+}
+
+.header {
+	width: 100%;
+	background-color: $quinary-color;
+	padding: 35px 0px 35px 0px;
+}
+
+section {
+	padding: 35px 0px 35px 0px;
+
+	@media screen and (max-width: 768px) {
+		padding: 25px 0px 25px 0px;
+	}
+
+	@media screen and (max-width: 576px) {
+		padding: 30px 0px 30px 0px;
+	}
+}
+
+.picture {
+	max-width: 540px;
+	display: block;
+	width: 100%;
+}
+
+.svg {
+	cursor: pointer;
+}
+
+.h-one {
+	padding-bottom: 20px;
+	font-size: 60px;
+	font-weight: 500;
+	line-height: 110%;
+	margin: 0px;
+}
+
+.h-two {
+	font-size: 40px;
+	font-weight: 500;
+	line-height: 110%;
+	color: $tredecenary-color;
+
+	@media screen and (max-width: 1200px) {
+		font-size: 30px;
+	}
+
+	@media screen and (max-width: 768px) {
+		font-size: 24px;
+		display: flex;
+		align-items: flex-end;
+	}
+}
+
+.main {
+	flex: 1;
+
+	@media screen and (max-width: 576px) {
+		padding: 0 10px;
+	}
+}
+
+.footer {
+	background-color: $quinary-color;
+	margin-top: 35px;
+
+	@media screen and (max-width: 768px) {
+		margin-top: 50px;
+	}
+
+	@media screen and (max-width: 576px) {
+		margin-top: 95px;
+	}
+}
+
+a {
+	color: inherit;
+	text-decoration: none;
+}
+
+li {
+	list-style: none;
+}
